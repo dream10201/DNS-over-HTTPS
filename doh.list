@@ -1,7 +1,6 @@
 https://1.0.0.1/dns-query
 https://1.0.0.2/dns-query
 https://1.0.0.3/dns-query
-https://120.53.53.53/dns-query
 https://130.59.31.248/dns-query
 https://130.59.31.251/dns-query
 https://162.159.36.1/dns-query
@@ -103,7 +102,7 @@ https://dns.datenquark.de/dns-query
 https://dns.decky.eu/dns-query
 https://dns.decloudus.com/dns-query
 https://dns.digitale-gesellschaft.ch/dns-query
-https://dns.dnsguard.pub/dns-query
+https://dns.digitalsize.net/dns-query
 https://dns.dnshome.de/dns-query
 https://dns.easyhns.com/dns-query
 https://dns.envs.net/dns-query
@@ -132,7 +131,6 @@ https://dns.marasov.id/dns-query
 https://dns.marbledfennec.net/dns-query
 https://dns.mateo.ovh/dns-query
 https://dns.mayx.eu.org/dns-query
-https://dns.mh4ckt3mh4ckt1c4s.xyz/dns-query
 https://dns.moklav.co.jp/dns-query
 https://dns.mullvad.net/dns-query
 https://dns.neeb.it/dns-query
@@ -145,6 +143,7 @@ https://dns.omada.cafe/dns-query
 https://dns.paesa.es/dns-query
 https://dns.paulo.nom.za/dns-query
 https://dns.practicallyunhackable.com/dns-query
+https://dns.quad9.net/dns-query
 https://dns.quad9.net:443/dns-query
 https://dns.quiet.rocks/dns-query
 https://dns.rbn.gr/dns-query
@@ -153,8 +152,8 @@ https://dns.retakecs.com/dns-query
 https://dns.roedel.cloud/dns-query
 https://dns.safesurfer.co.nz/dns-query
 https://dns.silen.org/dns-query
+https://dns.simplylinux.ch/dns-query
 https://dns.skrep.eu/dns-query
-https://dns.sktr.com.tr/dns-query
 https://dns.slinkyman.net/dns-query
 https://dns.smartguard.io/dns-query
 https://dns.switch.ch/dns-query
@@ -171,6 +170,8 @@ https://dns10.quad9.net/dns-query
 https://dns10.quad9.net:443/dns-query
 https://dns11.quad9.net/dns-query
 https://dns11.quad9.net:443/dns-query
+https://dns12.quad9.net/dns-query
+https://dns12.quad9.net:443/dns-query
 https://dns2.in-berlin.de/dns-query
 https://dns64.dns.yunzheng.space/dns-query
 https://dns9.quad9.net/dns-query
@@ -182,7 +183,6 @@ https://dnslow.me/dns-query
 https://dnsvps.familiamv.net/dns-query
 https://dog.dns.qwer.pw/dns-query
 https://doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr/dns-query
-https://doh.18bit.cn/dns-query
 https://doh.aaaab3n.moe/dns-query-114514
 https://doh.angry.im/dns-query
 https://doh.applied-privacy.net/query
@@ -238,10 +238,16 @@ https://freedns.controld.com/x-adguard
 https://freedns.controld.com/x-devdan
 https://freedns.controld.com/x-goodbyeads
 https://freedns.controld.com/x-hagezi-light
+https://freedns.controld.com/x-hagezi-normal
+https://freedns.controld.com/x-hagezi-pro
+https://freedns.controld.com/x-hagezi-proplus
+https://freedns.controld.com/x-hagezi-tif
+https://freedns.controld.com/x-hagezi-ultimate
+https://freedns.controld.com/x-oisd
+https://freedns.controld.com/x-oisd-basic
 https://freedom.mydns.network/dns-query
 https://gb-lon-w-p-2.nashkan.net/dns-query
 https://gdn01.dnscry.pt/dns-query
-https://geg01.dnscry.pt/dns-query
 https://grr01.dnscry.pt/dns-query
 https://gva01.dnscry.pt/dns-query
 https://haf01.dnscry.pt/dns-query
@@ -249,6 +255,7 @@ https://han01.dnscry.pt/dns-query
 https://hard.dnsforge.de/dns-query
 https://hel01.dnscry.pt/dns-query
 https://helios.plan9-dns.com/dns-query
+https://hkg01.dnscry.pt/dns-query
 https://hkg02.dnscry.pt/dns-query
 https://hkg03.dnscry.pt/dns-query
 https://huv01.dnscry.pt/dns-query
@@ -259,12 +266,10 @@ https://ie01.dns4me.net
 https://iev02.dnscry.pt/dns-query
 https://ind01.dnscry.pt/dns-query
 https://isb01.dnscry.pt/dns-query
-https://ist01.dnscry.pt/dns-query
 https://jax01.dnscry.pt/dns-query
 https://jhb01.dnscry.pt/dns-query
 https://jkt01.dnscry.pt/dns-query
 https://jnb01.dnscry.pt/dns-query
-https://jnb02.dnscry.pt/dns-query
 https://juuri.hagezi.org/dns-query
 https://kids.ns.nwps.fi/dns-query
 https://kiv01.dnscry.pt/dns-query
@@ -278,7 +283,6 @@ https://lis02.dnscry.pt/dns-query
 https://llk01.dnscry.pt/dns-query
 https://loadlow.me/dns-query
 https://lon01.dnscry.pt/dns-query
-https://los02.dnscry.pt/dns-query
 https://mad01.dnscry.pt/dns-query
 https://man01.dnscry.pt/dns-query
 https://masters-of-cloud.de/dns-query
@@ -291,7 +295,6 @@ https://moe01.dnscry.pt/dns-query
 https://mow01.dnscry.pt/dns-query
 https://mozilla.cloudflare-dns.com/dns-query
 https://mrs01.dnscry.pt/dns-query
-https://mru02.dnscry.pt/dns-query
 https://muc01.dnscry.pt/dns-query
 https://ncl01.dnscry.pt/dns-query
 https://noads.joindns4.eu/dns-query
@@ -313,7 +316,6 @@ https://ott01.dnscry.pt/dns-query
 https://par01.dnscry.pt/dns-query
 https://paranoia.mydns.network/dns-query
 https://pdx01.dnscry.pt/dns-query
-https://ped01.dnscry.pt/dns-query
 https://per.adfilter.net/dns-query
 https://phx01.dnscry.pt/dns-query
 https://pidoh.mapledns.net/dns-query
@@ -337,6 +339,7 @@ https://router.comss.one/dns-query
 https://sa01.dns4me.net
 https://safe.dot.dns.yandex.net/dns-query
 https://safeservedns.com/dns-query
+https://sao01.dnscry.pt/dns-query
 https://sea01.dnscry.pt/dns-query
 https://secure.hafnova.com/dns-query
 https://security.cloudflare-dns.com/dns-query
@@ -357,14 +360,13 @@ https://sof01.dnscry.pt/dns-query
 https://sto01.dnscry.pt/dns-query
 https://sto02.dnscry.pt/dns-query
 https://syd.adfilter.net/dns-query
+https://syd02.dnscry.pt/dns-query
 https://tbs01.dnscry.pt/dns-query
 https://tia01.dnscry.pt/dns-query
 https://tiger.dns.qwer.pw/dns-query
 https://tll01.dnscry.pt/dns-query
 https://tpa01.dnscry.pt/dns-query
-https://tpe01.dnscry.pt/dns-query
 https://trf01.dnscry.pt/dns-query
-https://tsm01.dnscry.pt/dns-query
 https://tsr01.dnscry.pt/dns-query
 https://tuu01.dnscry.pt/dns-query
 https://tyo02.dnscry.pt/dns-query
@@ -374,13 +376,13 @@ https://unfiltered.adguard-dns.com/dns-query
 https://unfiltered.joindns4.eu/dns-query
 https://unicast.uncensoreddns.org/dns-query
 https://us-chi-w-p-1.nashkan.net/dns-query
-https://us-jac-w-f-1.nashkan.net/dns-query
 https://us-jac-w-p-1.nashkan.net/dns-query
 https://us-kan-w-p-1.nashkan.net/dns-query
 https://us-nyc-w-p-1.nashkan.net/dns-query
 https://us01.dns4me.net
 https://us02.dns4me.net
 https://v.recipes/dns-ecs
+https://v.recipes/dns-query
 https://vie01.dnscry.pt/dns-query
 https://vno01.dnscry.pt/dns-query
 https://waw01.dnscry.pt/dns-query
