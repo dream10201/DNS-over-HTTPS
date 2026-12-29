@@ -1,4 +1,5 @@
 import base64
+import json
 import re
 import socket
 import subprocess
@@ -13,6 +14,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 JOBS = 20
+FAILURE_LIMIT = 3
 CHECK_LINKS = (
     "https://www.google.com/ncr", "https://store.steampowered.com",
     "https://github.com", "https://www.baidu.com",
@@ -21,7 +23,7 @@ BLOCK_KEYWORDS = ("github", "family", "clear", "clean", "adblock")
 BLOCK_SUFFIXES = (
     ".cn", ".xn--fiqs8s", ".xn--fiqz9s", ".alidns.com", ".dns.pub", ".doh.pub",
     ".dnspod.com", ".onedns.net", ".360.net", ".dbankcloud.com", ".huaweicloud.com",
-    ".dns.b612.me", ".dns.kxy.ink", ".hshh.org",
+    ".dns.b612.me", ".dns.kxy.ink", ".hshh.org", ".dot.pub", ".dns.imaicool.com", ".www.c-dns.com",
 )
 
 
@@ -71,13 +73,26 @@ def decode_stamp(stamp):
     return "https://" + host + path, ip_address(hint) if hint else None
 
 
-def candidates(tmp, in_cn):
+def optional_urls(path, pattern):
+    try:
+        urls = set(re.findall(pattern, path.read_text(), re.MULTILINE))
+    except (OSError, UnicodeError) as exc:
+        print(f"跳过 {path.name}，{exc}", file=sys.stderr)
+        return set()
+    if not urls:
+        print(f"跳过 {path.name}，未提取到 DoH 地址", file=sys.stderr)
+    else:
+        print(f"{path.name}: {len(urls)}")
+    return urls
+
+
+def candidates(tmp, in_cn, previous):
     table = (tmp / "curl.md").read_text().split("<!-- end of table -->")[0]
     wiki = {url for row in table.splitlines() if row.startswith("|") and row.count("|") >= 3
             for url in re.findall(r"https://[^\s|<>]+", row.split("|")[2])}
     adguard = set(re.findall(
-        r"DNS-over-HTTPS\s*(?:</td>)?\s*<td[^>]*>\s*<code>(https://[^<]+)</code>",
-        (tmp / "adguard").read_text(), re.IGNORECASE,
+        r"^\s*\|\s*DNS-over-HTTPS\s*\|\s*`(https://[^`\s]+)`",
+        (tmp / "adguard.md").read_text(), re.IGNORECASE | re.MULTILINE,
     ))
     stamps, blocked = set(), set()
     for line in (tmp / "stamps").read_text().splitlines():
@@ -95,7 +110,10 @@ def candidates(tmp, in_cn):
         if not urls:
             raise ValueError(f"{name} 未提取到 DoH 地址")
         print(f"{name}: {len(urls)}")
-    return {url for raw in wiki | adguard | stamps if (url := normalize(raw, blocked))}
+    disposable = optional_urls(tmp / "disposable.txt", r"^https://\S+$")
+    chromium = optional_urls(tmp / "chromium.cc", r'"(https://[^"{}\s]+)(?:\{\?dns\})?",\s*/\*ui_name=')
+    raw_urls = wiki | adguard | stamps | disposable | chromium | previous
+    return {url for raw in raw_urls if (url := normalize(raw, blocked))}
 
 
 def normalize(raw, blocked):
@@ -143,7 +161,7 @@ def check(url, in_cn):
     if not addresses:
         return False
     if any(not ip.is_global or ip.is_multicast or in_cn(ip) for ip in addresses):
-        return False
+        return None
 
     # 目标站的 HTTP 限流不影响 DoH 解析和 TLS 证书验证。
     cmd = ["curl", "-q", "-sI", "--noproxy", "*", "--parallel", "--fail-early", "-m", "9"]
@@ -156,15 +174,26 @@ def check(url, in_cn):
 
 def refresh(tmp, output):
     in_cn = load_cn(tmp / "cn.txt")
-    urls = sorted(candidates(tmp, in_cn))
+    previous = set(output.read_text().splitlines()) if output.exists() else set()
+    state = output.with_suffix(".failures.json")
+    counts = json.loads(state.read_text()) if state.exists() else {}
+    urls = sorted(candidates(tmp, in_cn, previous))
+    available, failures = [], {}
     with ThreadPoolExecutor(JOBS) as pool:
         results = pool.map(lambda url: check(url, in_cn), urls)
-        available = [url for url, ok in zip(urls, results) if ok]
-    previous = len(output.read_text().splitlines()) if output.exists() else 0
-    print(f"候选 {len(urls)}，可用 {len(available)}，上次 {previous}")
-    if not available or len(available) * 2 < previous:
+        for url, ok in zip(urls, results):
+            if ok:
+                available.append(url)
+            elif ok is False and url in previous:
+                count = counts.get(url, 0) + 1
+                if count < FAILURE_LIMIT:
+                    failures[url] = count
+    print(f"候选 {len(urls)}，可用 {len(available)}，暂留 {len(failures)}，上次 {len(previous)}")
+    if not available or len(available) * 2 < len(previous):
         raise SystemExit("可用数量异常，保留原列表")
-    (tmp / "doh.list").write_text("".join(url + "\n" for url in available))
+    published = sorted(available + list(failures))
+    (tmp / output.name).write_text("".join(url + "\n" for url in published))
+    (tmp / state.name).write_text(json.dumps(failures, indent=2) + "\n")
 
 
 if __name__ == "__main__":
