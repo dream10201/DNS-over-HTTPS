@@ -170,6 +170,7 @@ https://child-noads.joindns4.eu/dns-query
 https://child.joindns4.eu/dns-query
 https://chrome.cloudflare-dns.com/dns-query
 https://chromium.dns.nextdns.io
+https://chromium.dns.nextdns.io/dns-query
 https://chuncheon.dnsovertor.cc/dns-query
 https://cloud.tezoi.com/dns-query
 https://cloud2.holzmannclouddns.de/dns-query
@@ -218,6 +219,7 @@ https://dns.320888.xyz/dns-query
 https://dns.331376.xyz/dns-query
 https://dns.3wv.de/dns-query
 https://dns.70x4.ru/dns-query
+https://dns.7sec.com.br/dns-query
 https://dns.888654.xyz/dns-query
 https://dns.985900.xyz/dns-query
 https://dns.a47.me/dns-query
@@ -247,6 +249,7 @@ https://dns.b.ttlme.org/dns-query
 https://dns.b72.com/dns-query
 https://dns.bebasid.com/dns-query
 https://dns.belnet.be/dns-query
+https://dns.bezmezhau.com/dns-query
 https://dns.bgeneto.com/dns-query
 https://dns.bitservices.io/dns-query
 https://dns.bmwhocking.com/dns-query
@@ -275,6 +278,7 @@ https://dns.crystalyx.net/dns-query
 https://dns.csa-rz.de/dns-query
 https://dns.csaonline.de/dns-query
 https://dns.d94.xyz/dns-query
+https://dns.daemon.za.net/dns-query
 https://dns.dailydebian.com/dns-query
 https://dns.dallinbryce.com/dns-query
 https://dns.datenquark.de/dns-query
@@ -402,6 +406,7 @@ https://dns.nextdns.io/dnscrypt-proxy
 https://dns.nguyendn.com/dns-query
 https://dns.nic.in/dns-query
 https://dns.nick-slowinski.de/dns-query
+https://dns.nicolas-dorriere.fr/dns-query
 https://dns.ningkelle.id/dns-query
 https://dns.njal.la/dns-query
 https://dns.nodoa.me/dns-query
@@ -538,6 +543,7 @@ https://dns2.saferbfc.org/dns-query
 https://dns2.workx.dev/dns-query
 https://dns64.dns.yunzheng.space/dns-query
 https://dns9.quad9.net/dns-query
+https://dnsblock.grisumedia.de/dns-query
 https://dnsbunker.org/dns-query
 https://dnsdoh.art/dns-query
 https://dnses.alekberg.net/dns-query
@@ -582,6 +588,7 @@ https://doh.domreg.lt/dns-query
 https://doh.eddi.net/dns-query
 https://doh.ersei.net/dns-query
 https://doh.ffmuc.net/dns-query
+https://doh.funil.de/dns-query
 https://doh.futa.gg/dns-query
 https://doh.haus/dns-query
 https://doh.hosterra.tech/dns-query
@@ -619,6 +626,7 @@ https://doh.suche.org/dns-query
 https://doh.sz-dns.com/dns-query
 https://doh.tiar.app/dns-query
 https://doh.tiarap.org/dns-query
+https://doh.totoro.pub/dns-query
 https://doh.tsmu.co.id/dns-query
 https://doh.umbrella.com/dns-query
 https://doh.webnmail.de/dns-query
@@ -653,6 +661,7 @@ https://fet02.dnscry.pt/dns-query
 https://filter.dns.yunzheng.space/dns-query
 https://filter.myaddr.io/dns-query
 https://firefox.dns.nextdns.io/dns-query
+https://fr-dns1.bancuh.com/dns-query
 https://fra01.dnscry.pt/dns-query
 https://fra02.dnscry.pt/dns-query
 https://frd4wvnobp.cloudflare-gateway.com/dns-query
@@ -706,6 +715,7 @@ https://homelab.terabit.net.id/dns-query
 https://hope.wozcom.ru/dns-query
 https://huv01.dnscry.pt/dns-query
 https://iah01.dnscry.pt/dns-query
+https://ibksturm.synology.me/dns-query
 https://ibuki.cgnat.net/dns-query
 https://ie01.dns4me.net
 https://ie01.dns4me.net/dns-query
@@ -722,6 +732,7 @@ https://jhb01.dnscry.pt/dns-query
 https://jnb01.dnscry.pt/dns-query
 https://jnb02.dnscry.pt/dns-query
 https://jonzalvo.duckdns.org/dns-query
+https://jp-dns1.bancuh.com/dns-query
 https://jp-kix.doh.sb/dns-query
 https://jp-nrt.doh.sb/dns-query
 https://jp.95576.app/dns-query
@@ -767,6 +778,7 @@ https://mow01.dnscry.pt/dns-query
 https://mozilla.cloudflare-dns.com/dns-query
 https://mresquire.com/dns-query
 https://mrs01.dnscry.pt/dns-query
+https://mru02.dnscry.pt/dns-query
 https://muc01.dnscry.pt/dns-query
 https://mycloud-dns.duckdns.org/dns-query
 https://myfreedns.dogsmedia.de/dns-query
@@ -874,11 +886,13 @@ https://sandbox.opendns.com/dns-query
 https://sao01.dnscry.pt/dns-query
 https://sascha-rabold.de/dns-query
 https://sea01.dnscry.pt/dns-query
+https://secure.anudeep.me/dns-query
 https://secure.hafnova.com/dns-query
 https://security.cloudflare-dns.com/dns-query
 https://sel02.dnscry.pt/dns-query
 https://seoul.dnsovertor.cc/dns-query
 https://servis4u.top/dns-query
+https://sg-dns1.bancuh.com/dns-query
 https://sg01.dns4me.net
 https://sg01.dns4me.net/dns-query
 https://sg2.ooroot.com/dns-query
@@ -911,6 +925,7 @@ https://tenclubamst.ru/dns-query
 https://test.143.sh/dns-query
 https://test.businessconnect.com.tr/dns-query
 https://test.privatenode.ru/dns-query
+https://testaghome.meshkov.info/dns-query
 https://tia01.dnscry.pt/dns-query
 https://tiger.dns.qwer.pw/dns-query
 https://tlan.aa1.netvolante.jp/dns-query
