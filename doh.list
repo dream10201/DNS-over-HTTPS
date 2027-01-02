@@ -28,16 +28,6 @@ https://94.140.14.15/dns-query
 https://94.140.15.15/dns-query
 https://94.140.15.16/dns-query
 https://9827015.xyz/dns-query
-https://[2001:4860:4860::8844]/dns-query
-https://[2001:4860:4860::8888]/dns-query
-https://[2001:620:0:ff::2]/dns-query
-https://[2001:620:0:ff::3]/dns-query
-https://[2606:4700:4700::1001]/dns-query
-https://[2606:4700:4700::1002]/dns-query
-https://[2606:4700:4700::1003]/dns-query
-https://[2606:4700:4700::1111]/dns-query
-https://[2606:4700:4700::1112]/dns-query
-https://[2606:4700:4700::1113]/dns-query
 https://abe01.dnscry.pt/dns-query
 https://abel.waringer-atg.de/dns-query
 https://abn01.dnscry.pt/dns-query
@@ -63,7 +53,6 @@ https://adguard-acros.duckdns.org/dns-query
 https://adguard-kartoffel.zernico.de/dns-query
 https://adguard-us1.cloudmini.net/dns-query
 https://adguard.19151120.xyz/dns-query
-https://adguard.acrobyte.org/dns-query
 https://adguard.alu.dog/dns-query
 https://adguard.amscenter.net/dns-query
 https://adguard.cloudycloudface.online/dns-query
@@ -77,7 +66,6 @@ https://adguard.esersoft.com/dns-query
 https://adguard.greenbridge.ai/dns-query
 https://adguard.h4nt3r.com/dns-query
 https://adguard.haneulo.com/dns-query
-https://adguard.hoangcongchuc.com/dns-query
 https://adguard.infrapod.nl/dns-query
 https://adguard.itclogic.cloud/dns-query
 https://adguard.meddy94.de/dns-query
@@ -171,7 +159,6 @@ https://child.joindns4.eu/dns-query
 https://chrome.cloudflare-dns.com/dns-query
 https://chromium.dns.nextdns.io
 https://chromium.dns.nextdns.io/dns-query
-https://chuncheon.dnsovertor.cc/dns-query
 https://cloud.tezoi.com/dns-query
 https://cloud2.holzmannclouddns.de/dns-query
 https://cloudflare-dns.com/dns-query
@@ -234,6 +221,7 @@ https://dns.adnull.com/dns-query
 https://dns.aixxycode.id/dns-query
 https://dns.akashperera.online/dns-query
 https://dns.akuma-labs.duckdns.org/dns-query
+https://dns.almir1904.eu/dns-query
 https://dns.alvosec.com/dns-query
 https://dns.alwynstudio.com.au/dns-query
 https://dns.anon.no/dns-query
@@ -266,7 +254,6 @@ https://dns.chenu.ch/dns-query
 https://dns.chilimac.net/dns-query
 https://dns.christerwaren.fi
 https://dns.christerwaren.fi/dns-query
-https://dns.chromeina.top/dns-query
 https://dns.chunghwamc.com/dns-query
 https://dns.cloudflare.com/dns-query
 https://dns.coderoria.com/dns-query
@@ -286,6 +273,7 @@ https://dns.deadsec.net/dns-query
 https://dns.decky.eu/dns-query
 https://dns.decloudus.com/dns-query
 https://dns.dekedin.me/dns-query
+https://dns.deldown.de/dns-query
 https://dns.dev-umbrellagov.com/dns-query
 https://dns.digitale-gesellschaft.ch/dns-query
 https://dns.digitalsize.net/dns-query
@@ -380,9 +368,7 @@ https://dns.maitrekuc.fr/dns-query
 https://dns.marasov.id/dns-query
 https://dns.marbledfennec.net/dns-query
 https://dns.mateo.ovh/dns-query
-https://dns.maybe.icu/dns-query
 https://dns.mayx.eu.org/dns-query
-https://dns.meeo.win/dns-query
 https://dns.melvin2204.nl/dns-query
 https://dns.mihanentalpo.me/dns-query
 https://dns.mikeliu.org/dns-query
@@ -424,7 +410,6 @@ https://dns.ostfriese.org/dns-query
 https://dns.pacificmonster.com/dns-query
 https://dns.paesa.es/dns-query
 https://dns.panszelescik.pl/dns-query
-https://dns.pari.network/dns-query
 https://dns.paulo.nom.za/dns-query
 https://dns.paxavemedia.com/dns-query
 https://dns.pccoach.nl/dns-query
@@ -491,11 +476,10 @@ https://dns.tkhome.nl/dns-query
 https://dns.tls-data.de/dns-query
 https://dns.twnic.tw/dns-query
 https://dns.umbrella.com/dns-query
-https://dns.unerror.network/dns-query
 https://dns.unpak.ac.id/dns-query
 https://dns.vaioswolke.xyz/dns-query
 https://dns.valconnect.ru/dns-query
-https://dns.velyn.my.id/dns-query
+https://dns.vault81.de/dns-query
 https://dns.vinnyp.xyz/dns-query
 https://dns.vkname.com/dns-query
 https://dns.w3ctag.org/dns-query
@@ -537,10 +521,8 @@ https://dns2.lezainski.com/dns-query
 https://dns2.nextdns.io/dns-query
 https://dns2.nhgnet.de/dns-query
 https://dns2.nordvpn.com/dns-query
-https://dns2.qpt.one/dns-query
 https://dns2.rocksdns.ovh/dns-query
 https://dns2.saferbfc.org/dns-query
-https://dns2.workx.dev/dns-query
 https://dns64.dns.yunzheng.space/dns-query
 https://dns9.quad9.net/dns-query
 https://dnsblock.grisumedia.de/dns-query
@@ -555,13 +537,11 @@ https://dnsse.alekberg.net/dns-query
 https://dnsvps.familiamv.net/dns-query
 https://dog.dns.qwer.pw/dns-query
 https://doh-2.seby.io/dns-query
-https://doh-de.blahdns.com/dns-query
 https://doh-dilution-to-upstreams-adguardhome.nicolas-dorriere.fr/dns-query
 https://doh-lb-ca-tor.dnsflex.com/dns-query
 https://doh-mullvad.quad9.net/dns-query
 https://doh-primary-pool.goodbyegambling.com/dns-query
 https://doh-rs.whalebone.io/dns-query
-https://doh-sg.blahdns.com/dns-query
 https://doh.42l.fr/dns-query
 https://doh.aaaab3n.moe/dns-query
 https://doh.aaaab3n.moe/dns-query-114514
@@ -578,7 +558,6 @@ https://doh.blitarian.com/dns-query
 https://doh.bortzmeyer.fr
 https://doh.bt.com/dns-query
 https://doh.buzz/dns-query
-https://doh.ccb-net.it/dns-query
 https://doh.datahata.by/dns-query
 https://doh.denypradana.com/dns-query
 https://doh.disconnect.app/dns-query
@@ -686,7 +665,6 @@ https://freedns.controld.com/x-hagezi-proplus
 https://freedns.controld.com/x-hagezi-tif
 https://freedns.controld.com/x-hagezi-ultimate
 https://freedns.controld.com/x-oisd
-https://freedns.controld.com/x-oisd-basic
 https://freedns.controld.com/x-stevenblack
 https://freedom.mydns.network/dns-query
 https://gailhermes.duckdns.org/dns-query
@@ -696,6 +674,7 @@ https://ginnungagap.rabenhain.net/dns-query
 https://grr01.dnscry.pt/dns-query
 https://guard.miracloud.fr/dns-query
 https://guard.telesterion.de/dns-query
+https://h.gjrick.tw/dns-query
 https://hades001.spv.gg/dns-query
 https://han01.dnscry.pt/dns-query
 https://hard.dnsforge.de/dns-query
@@ -723,10 +702,8 @@ https://iev02.dnscry.pt/dns-query
 https://in-blr.doh.sb/dns-query
 https://ind01.dnscry.pt/dns-query
 https://isb01.dnscry.pt/dns-query
-https://ist01.dnscry.pt/dns-query
 https://jabber-germany.de/dns-query
 https://jackyes.ovh/dns-query
-https://japan.dnsovertor.cc/dns-query
 https://jax01.dnscry.pt/dns-query
 https://jhb01.dnscry.pt/dns-query
 https://jnb01.dnscry.pt/dns-query
@@ -786,6 +763,7 @@ https://myrdlo.ignorelist.com/dns-query
 https://ncl01.dnscry.pt/dns-query
 https://nd.lgprk.com/dns-query
 https://nidns.tehnopron.org/dns-query
+https://nl-ams.doh.sb/dns-query
 https://nl.dns.privex.io/dns-query
 https://noads.ddnsgeek.com/dns-query
 https://noads.joindns4.eu/dns-query
@@ -890,9 +868,9 @@ https://secure.anudeep.me/dns-query
 https://secure.hafnova.com/dns-query
 https://security.cloudflare-dns.com/dns-query
 https://sel02.dnscry.pt/dns-query
-https://seoul.dnsovertor.cc/dns-query
 https://servis4u.top/dns-query
 https://sg-dns1.bancuh.com/dns-query
+https://sg-sin.doh.sb/dns-query
 https://sg01.dns4me.net
 https://sg01.dns4me.net/dns-query
 https://sg2.ooroot.com/dns-query
@@ -917,7 +895,6 @@ https://srv04.dns64.de/dns-query
 https://standard.mask.ad/dns-query
 https://sto01.dnscry.pt/dns-query
 https://stratus.bugz.fr/dns-query
-https://sudo.rm-rf.cloud/dns-query
 https://sunnygyl.com/dns-query
 https://syd.adfilter.net/dns-query
 https://syd02.dnscry.pt/dns-query
